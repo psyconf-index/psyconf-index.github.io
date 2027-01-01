@@ -1,24 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0">
   <channel>
-    <title>PsyConf Index — CFP deadlines in December 2026</title>
+    <title>PsyConf Index — CFP deadlines in January 2027</title>
     <link>https://psyconf-index.github.io/</link>
-    <description>Calls for papers closing in December 2026.</description>
+    <description>Calls for papers closing in January 2027.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 01 Dec 2026 08:15:12 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 06:56:45 GMT</lastBuildDate>
     <item>
-      <title>APS&apos; 27 - Annual Convention, 27-30th May, Seattle, USA</title>
-      <description>Annual international convention of the Association for Psychological Science covering empirical research across all psychological subdisciplines. CFP deadline: December 1, 2026. Format: in person. Languages: en.</description>
-      <link>https://www.psychologicalscience.org/conventions/2027-aps-annual-convention</link>
-      <guid isPermaLink="true">https://www.psychologicalscience.org/conventions/2027-aps-annual-convention</guid>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>SPR&apos; 27 - 58th Annual Meeting, 30th June - 3rd July, Stockholm, Sweden</title>
-      <description>58th International Annual Meeting of the Society for Psychotherapy Research on the theme &apos;Beyond Boundaries - Connecting Global Psychotherapy Research&apos;, with separate in-person and online tracks. CFP deadline: December 18, 2026. Format: hybrid. Languages: en.</description>
-      <link>https://www.psychotherapyresearch.org/page/spr2027</link>
-      <guid isPermaLink="true">https://www.psychotherapyresearch.org/page/spr2027</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <title>APA&apos; 27 - Annual Convention, 12-14th August, San Francisco, USA</title>
+      <description>Annual convention of the American Psychological Association held in San Francisco and online, covering research, clinical practice, and policy. CFP deadline: January 13, 2027. Format: hybrid. Languages: en.</description>
+      <link>https://convention.apa.org/proposals</link>
+      <guid isPermaLink="true">https://convention.apa.org/proposals</guid>
+      <pubDate>Wed, 13 Jan 2027 00:00:00 GMT</pubDate>
     </item>
   </channel>
 </rss>
